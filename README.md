@@ -98,7 +98,7 @@
 1. **Generate User Accounts**
    - Log into `DC-1` as `jane_admin`.
    - Open PowerShell ISE as an administrator.
-   - Copy and paste the script from [Generate-Names-Create-Users.ps1](https://github.com/joshmadakor1/AD_PS/blob/master/Generate-Names-Create-Users.ps1) into a new file.
+   - Copy and paste the script from [Generate-Names-Create-Users.ps1](https://github.com/Leo-Muthukumar/Active-Directory-Bulk-User-Creation/blob/main/Generate-Names-Create-Users.ps1) into a new file.
    - Run the script to create user accounts.
    - Check ADUC for newly created accounts in the appropriate OU.
 
